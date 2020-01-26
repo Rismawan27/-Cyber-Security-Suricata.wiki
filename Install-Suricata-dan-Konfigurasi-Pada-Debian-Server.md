@@ -2,7 +2,8 @@
 
 Pertama, perbarui repositori dengan perintah berikut:
 
-# apt-get update
+apt-get update
+
 
 Selanjutnya, download versi stabil terbaru dari Suricata dari situs. Jika tidak, Anda dapat mengunduhnya langsung dengan perintah berikut:
 
